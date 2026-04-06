@@ -1,6 +1,6 @@
 'use strict'; //开启严格模式
 export {default as Button} from './components/button/index';
-export type {ButtonProps} from './components/button/index.d';
+export type {AyongButtonElement} from './components/button/index.d';
 export {
     Alipay,
     Alert,
